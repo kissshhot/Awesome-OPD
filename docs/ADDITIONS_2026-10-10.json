@@ -337,6 +337,15 @@
       ],
       "name": "SGUID",
       "direction": "White-Box OPD · PI-based OPSD"
+    },
+    {
+      "id": "2610.04272",
+      "path": [
+        "Related Work",
+        "Related Work: OPD Mechanism Analysis"
+      ],
+      "name": "Rethinking Multi-Teacher Self-Distillation",
+      "direction": ""
     }
   ]
 }
