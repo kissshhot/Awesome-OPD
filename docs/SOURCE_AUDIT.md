@@ -1,6 +1,6 @@
 # Source Audit
 
-Review date: **2026-10-10**. Inventory baseline: **70fe1f235f59c77650ce535b856d5bdf22de4e9e**.
+Review date: **2026-12-23**. Inventory baseline: **70fe1f235f59c77650ce535b856d5bdf22de4e9e**.
 
 The baseline README contained **73 unique arXiv papers**: 1 survey, 46 method entries, and 26 related-work entries. Its badge reported 70. All 73 paper identifiers and canonical source URLs are retained. This update adds **41** verified papers and technical reports, for **114** total entries. Decorative badges with stale counts were replaced by an auditable total. The baseline section names, heading levels, order, paper placement, direction labels, relative order of original entries, and original section anchors are preserved. New entries are appended within existing sections.
 
@@ -156,6 +156,7 @@ All rows were checked on the review date above. Method links identify the additi
 | <a id="paper-2610-11959"></a>[2610.11959](https://arxiv.org/abs/2610.11959) | MiMo-V2.6: Scaling Reinforcement Learning Towards Self-Improvement<br>Authors: Xiaomi LLM-Core Team: Zongming Qiao et al. | 2026-10-08 | v1 · 2026-10-08 | M — abstract/history + [§5.6, Figure 13, §7.1](https://arxiv.org/html/2610.11959v1) |
 | <a id="paper-2610-11989"></a>[2610.11989](https://arxiv.org/abs/2610.11989) | MetaOPD: Meta-Learned Token Weighting for On-Policy Distillation<br>Authors: Zipeng Wang, Xinpeng Dong, Yuefan Wang, Pingchen Lu, Xian Wei, Kun Kuang, Fei Wu, Zhongxiang Dai, Min Zhang | 2026-10-08 | v1 · 2026-10-08 | M — abstract/history + [Sections 3.1–3.2 and Algorithm 1](https://arxiv.org/html/2610.11989v1) |
 | <a id="paper-2610-12367"></a>[2610.12367](https://arxiv.org/abs/2610.12367) | Which Skill to Distill? SGUID: Selecting a Compact Skill Bank for Model-Skill Co-Evolution<br>Authors: Yuhan Liu, Xiyao Ma, Zhongkai Sun, Xu Han, Chengyuan Ma, Benjamin Z. Yao, Chenlei Guo | 2026-10-08 | v1 · 2026-10-08 | M — abstract/history + [Sections 2.2–2.3 and 3](https://arxiv.org/html/2610.12367v1) |
+| <a id="paper-2612-36522"></a>[2612.36522](https://arxiv.org/abs/2612.36522) | Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation<br>Authors: Linhao Zhong, Huanyi Zheng, Liyang Li, Xuehao Wang, Duochao Shi, Haokai Zhang, Jiuhe Shu, Xiaoman Li, Hao Chen, Jingdong Chen, Chunhua Shen | 2026-12-22 | v1 · 2026-12-22 | M — abstract/history + [Sections 2–4](https://arxiv.org/pdf/2612.36522v1) |
 
 ## Maintenance
 
