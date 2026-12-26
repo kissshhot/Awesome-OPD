@@ -81,7 +81,8 @@ def classification(text):
             current = title
             path = {depth: name for depth, name in path.items() if depth < level}
             path[level] = title
-            if title not in auxiliary:
+            navigation_heading = level == 3 and path.get(2) == "Direction Overview"
+            if title not in auxiliary and not navigation_heading:
                 headings.append((level, title))
         if not line.startswith("|"):
             continue
@@ -99,6 +100,51 @@ def classification(text):
                 direction = ""
             entries.append((aid, tuple(path.values()), name, direction))
     return headings, directions, entries
+
+
+def validate_direction_navigation(text, directions, entries):
+    """Check navigation against existing labels without changing paper placement."""
+    if "## Direction Overview\n" not in text:
+        check(False, "Missing Direction Overview")
+        return set()
+    section = text.split("## Direction Overview\n", 1)[1].split("\n## ", 1)[0]
+    parts = re.split(r"(?m)^### ", section)
+    if len(parts) == 1:
+        return set()  # Older catalogs did not have a direction index.
+    methods = [entry for entry in entries if entry[1] == ("Methods",)]
+    groups = []
+    for title in directions:
+        label = title.split(" ", 1)[1]
+        if label == "Agent / Embodied OPD":
+            label = "Agent OPD"  # Preserve both existing spellings.
+        groups.append((title, label))
+    known = {label for _, label in groups}
+    for _, _, _, labels in methods:
+        for label in labels.split(" · "):
+            if label and label not in known:
+                groups.append((label, label))
+                known.add(label)
+    check([part.splitlines()[0] for part in parts[1:]] == [title for title, _ in groups],
+          "Direction index headings differ from the original overview and entry labels")
+    targets, toc_expected = set(), []
+    for part, (title, label) in zip(parts[1:], groups):
+        target = "#direction-" + re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")
+        targets.add(target)
+        toc_expected.append(("  ", title, target))
+        expected = [(name, "#paper-" + aid.replace(".", "-"))
+                    for aid, _, name, labels in methods if label in labels.split(" · ")]
+        actual = re.findall(r"\[([^\]]+)\]\((#paper-[^)]+)\)", part)
+        check(actual == expected, f"Direction index papers or order differ: {title}")
+        count = re.search(r"<summary>Browse (\d+) papers?</summary>", part)
+        check(count is not None and int(count[1]) == len(expected), f"Stale direction count: {title}")
+        check(f'<a id="{target[1:]}"></a>\n\n### {title}\n' in section,
+              f"Missing direction heading anchor: {title}")
+    if "## Table of Contents\n" in text:
+        toc = text.split("## Table of Contents\n", 1)[1].split("\n## ", 1)[0]
+        toc_actual = re.findall(r"(?m)^([ \t]*)- \[([^\]]+)\]\((#direction-[^)]+)\)$", toc)
+        toc_actual = [item for item in toc_actual if item[2] != "#direction-overview"]
+        check(toc_actual == toc_expected, "Direction links in the table of contents differ from the index")
+    return targets
 
 
 def main():
@@ -203,6 +249,7 @@ def main():
     total = re.search(r"\*\*(\d+) papers\*\*", readme)
     check(total is not None and int(total[1]) == len(papers), "Displayed paper count is stale")
     headings, directions, entries = classification(readme)
+    direction_targets = validate_direction_navigation(readme, directions, entries)
     groups = Counter(entry[1] for entry in entries)
     check(not CJK.search(audit), "Audit should be in English")
 
@@ -241,7 +288,9 @@ def main():
             for aid, path, name, direction in entries:
                 check((path, name, direction) == expected.get(aid), f"Paper placement, name, or direction differs from baseline/manifest: {aid}")
             def toc(text):
-                return text.split("## Table of Contents\n", 1)[1].split("\n## ", 1)[0].split("\n---", 1)[0].strip()
+                section = text.split("## Table of Contents\n", 1)[1].split("\n## ", 1)[0]
+                items = re.findall(r"(?m)^([ \t]*)- \[([^\]]+)\]\(([^)]+)\)$", section)
+                return [item for item in items if item[2] not in direction_targets]
             check("## Table of Contents\n" in readme, "Missing original Table of Contents")
             if "## Table of Contents\n" in readme:
                 check(toc(readme) == toc(base.stdout), "Original table-of-contents structure changed")
@@ -254,7 +303,7 @@ def main():
     print(f"PASS: submission, revision, and review dates do not exceed {args.as_of}")
     if args.baseline:
         print(f"PASS: all paper identifiers and canonical source URLs preserved from {args.baseline}")
-        print(f"PASS: original classification unchanged from {args.baseline}: section names, hierarchy, order, direction overview, paper placement, names, direction labels, entry order, and navigation")
+        print(f"PASS: original classification unchanged from {args.baseline}: section names, hierarchy, order, direction overview, paper placement, names, direction labels, entry order, and original navigation")
         if args.additions:
             print(f"PASS: {len(approved)} additions exactly match the reviewed manifest and use existing categories")
     print("Manual review still required: source truth, bilingual meaning, and external link access.")

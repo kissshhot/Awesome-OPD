@@ -1,6 +1,6 @@
 # Recent Literature Search — 2026-12-26
 
-Cutoff and access date: **2026-12-26 (UTC)**. Priority window: **2026-10-11 through 2026-12-26**. Working catalog before this update: **24c82bf**, with **114** unique papers. Original classification baseline: **70fe1f2**.
+Cutoff and access date: **2026-12-26 (UTC)**. Priority window: **2026-10-11 through 2026-12-26**. Working catalog before this update: **031eb16**, with **114** unique papers. Original classification baseline: **43cf1eb**.
 
 This update merges **4** reviewed paper contributions and adds **30** further papers, for **148** catalog entries. There are **25** new Methods entries and **9** new OPD Mechanism Analysis entries. All original headings, directions, paper placements, existing rows, and relative order are preserved. The [cumulative addition manifest](ADDITIONS_2026-10-10.json) contains **75** additions relative to the 73-paper original baseline. The [2026-10-10 search record](RECENT_SEARCH_2026-10-10.md) remains a historical snapshot.
 
@@ -86,6 +86,6 @@ The catalog's standard-library validator checks duplicate identifiers, bilingual
 
 ```sh
 python3 scripts/validate_catalog.py
-python3 scripts/validate_catalog.py --baseline 70fe1f2 --additions docs/ADDITIONS_2026-10-10.json --as-of 2026-12-26
+python3 scripts/validate_catalog.py --baseline 43cf1eb --additions docs/ADDITIONS_2026-10-10.json --as-of 2026-12-26
 git diff --check
 ```

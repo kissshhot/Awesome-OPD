@@ -1,6 +1,6 @@
 # Recent Literature Search — 2026-10-10
 
-Cutoff and access date: **2026-10-10 (UTC)**. Priority window: **2026-08-10 through 2026-10-10**. Working catalog before this update: **5d575fc**, with 73 unique papers; original classification baseline: **70fe1f2**.
+Cutoff and access date: **2026-10-10 (UTC)**. Priority window: **2026-08-10 through 2026-10-10**. Working catalog before this update: **16e344f**, with 73 unique papers; original classification baseline: **43cf1eb**.
 
 This curated update adds **41** independently identified papers and technical reports: **35** first submitted within the priority window and **6** earlier, directly relevant omissions. The catalog now contains **114** entries. Additions comprise 34 Methods entries and 7 OPD Mechanism Analysis entries. Eleven are system or infrastructure reports that actually use OPD; DiffusionOPSD is a separate method technical report. Every new entry has abstract/metadata and named method or analysis sections checked (**M**). No experiments, code, or weights were reproduced.
 
@@ -128,7 +128,7 @@ Other discovery-only search hits were not promoted to verified catalog entries. 
 Run the structural check from the repository root:
 
 ```sh
-python3 scripts/validate_catalog.py --baseline 70fe1f2 --additions docs/ADDITIONS_2026-10-10.json --as-of 2026-10-10
+python3 scripts/validate_catalog.py --baseline 43cf1eb --additions docs/ADDITIONS_2026-10-10.json --as-of 2026-10-10
 git diff --check
 ```
 

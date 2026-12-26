@@ -8,6 +8,8 @@ Use the [README scope criteria](README.md#scope-and-terminology) to identify who
 
 Preserve the existing classification: Surveys, Direction Overview, Methods, and Related Work with its six named subtopics. Keep section names, heading levels, section order, existing paper placement, per-paper direction labels, and existing entry order unchanged when editing the catalog. Append verified additions to the most relevant existing section and use the existing direction vocabulary. Do not create a second row for the same arXiv identifier.
 
+Direction Overview also contains navigation headings using the original overview names and any additional labels already present in method rows. Keep each index in table order and include a multi-label paper in every matching index. Index links point to the single full bilingual row; they do not assign a new primary category or move that row. Update the index links and counts when adding a paper. The overview name `Agent / Embodied OPD` continues to index the existing entry label `Agent OPD`; preserve both spellings.
+
 When an original direction label has a conceptual boundary, explain the actual sampling process and feedback in both summaries without moving or relabeling the paper. For example, SSD retains its original Methods placement and Black-Box OPD label, while its summary states that it is teacher-free and does not meet the strict teacher-feedback criterion. A factual clarification does not authorize a taxonomy change.
 
 ## Sources and Evidence
@@ -33,7 +35,7 @@ Use the six-column README format below. Replace every placeholder and add a corr
 ```markdown
 | Paper and original direction | First submitted | English | Chinese summary | Source | Checked |
 | --- | --- | --- | --- | --- | --- |
-| **Method name**<br>Original direction labels | YYYY-MM-DD | Mechanism and scope in English. | Matching Chinese translation. | [arXiv YYMM.NNNNN](https://arxiv.org/abs/YYMM.NNNNN) | [A · v1](docs/SOURCE_AUDIT.md#paper-YYMM-NNNNN) |
+| **Method name**<a id="paper-YYMM-NNNNN"></a><br>Original direction labels | YYYY-MM-DD | Mechanism and scope in English. | Matching Chinese translation. | [arXiv YYMM.NNNNN](https://arxiv.org/abs/YYMM.NNNNN) | [A · v1](docs/SOURCE_AUDIT.md#paper-YYMM-NNNNN) |
 ```
 
 Keep the existing Chinese-summary column header when editing the actual catalog. Escape a literal pipe as `\|` inside a table cell, and use `<br>` to separate a method name from its original direction labels. Omit the line break and direction text for entries that had no direction label. Preserve the existing section headings and anchors.
@@ -50,10 +52,10 @@ git diff --check
 For the current authorized additions, verify preservation of the original inventory and classification plus the explicit addition manifest:
 
 ```sh
-python3 scripts/validate_catalog.py --baseline 70fe1f2 --additions docs/ADDITIONS_2026-10-10.json --as-of 2026-12-26
+python3 scripts/validate_catalog.py --baseline 43cf1eb --additions docs/ADDITIONS_2026-10-10.json --as-of 2026-12-26
 ```
 
-Baseline mode compares section names, heading levels, section order, the direction overview, every original paper's section and direction labels, and relative entry order, as well as paper identifiers and canonical links. Without `--additions`, it still requires the exact original inventory. With `--additions`, it accepts only the manifest's exact additional identifiers, display names, directions, and existing section paths; it still rejects a moved or missing original entry, a new category, or an unlisted addition. Extend the reviewed manifest explicitly for a future authorized addition rather than resetting the baseline or weakening preservation checks. Update the displayed total only when the inventory changes.
+Baseline mode compares classification section names, heading levels, section order, the direction overview, every original paper's section and direction labels, and relative entry order, as well as paper identifiers and canonical links. Navigation-only headings inside Direction Overview are checked separately against the existing names, labels, exact paper membership, order, anchors, and counts. The table of contents retains the original links and adds the verified direction-index links. Without `--additions`, baseline mode still requires the exact original inventory. With `--additions`, it accepts only the manifest's exact additional identifiers, display names, directions, and existing section paths; it still rejects a moved or missing original entry, a new category, or an unlisted addition. Extend the reviewed manifest explicitly for a future authorized addition rather than resetting the baseline or weakening preservation checks. Update the displayed total only when the inventory changes.
 
 The validator also checks table shapes, duplicate papers, valid dates no later than the cutoff (today UTC by default), audit versions/statuses, summary language presence, numeric parity, relative file links, and local anchors. It does not check scientific truth, translation meaning, or remote availability. Read both summaries side by side and open every changed external link, recording access limitations separately from broken links.
 
