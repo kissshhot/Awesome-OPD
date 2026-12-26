@@ -354,6 +354,15 @@
       ],
       "name": "MultiAgent-OPD",
       "direction": "White-Box OPD · OPD × RL Hybrid · Agent OPD"
+    },
+    {
+      "id": "2610.04272",
+      "path": [
+        "Related Work",
+        "Related Work: OPD Mechanism Analysis"
+      ],
+      "name": "Rethinking Multi-Teacher Self-Distillation",
+      "direction": ""
     }
   ]
 }

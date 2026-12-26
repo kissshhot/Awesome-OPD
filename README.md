@@ -2,7 +2,7 @@
 
 A curated reading list on **on-policy distillation**, **on-policy self-distillation**, and related post-training research. OPD learns from teacher feedback on student-generated trajectories to reduce the training–inference distribution mismatch of offline imitation.
 
-**116 papers** · **Source review: 2026-12-26** · **English and Chinese paper summaries**
+**117 papers** · **Source review: 2026-12-26** · **English and Chinese paper summaries**
 
 [Table of contents](#table-of-contents) · [Scope and terminology](#scope-and-terminology) · [Source audit](docs/SOURCE_AUDIT.md) · [Recent additions](docs/RECENT_SEARCH_2026-10-10.md) · [Contributing](CONTRIBUTING.md)
 
@@ -211,6 +211,8 @@ The original six topics and all 26 related-work entries are retained in their or
 | **OPD Skills vs. Knowledge** | 2026-10-07 | Separates factual recall from compositional skill using controlled teacher training, then varies prefix source and KL direction. In the tested settings, reverse-KL OPD transfers compositional skill more reliably than new facts; forward KL improves factual transfer, so the result does not establish a limitation of every OPD objective. | 通过受控教师训练区分事实记忆与组合技能，再分别改变前缀来源和 KL 方向。在所测试的设置中，反向 KL OPD 对组合技能的迁移比对新事实更可靠；正向 KL 改善了事实迁移，因此该结果并不表明所有 OPD 目标都具有同样的限制。 | [arXiv 2610.09639](https://arxiv.org/abs/2610.09639) | [M · v1](docs/SOURCE_AUDIT.md#paper-2610-09639) |
 | **PAMA** | 2026-10-08 | Audits whether a prompt participated in OPD using changes between pre- and post-distillation student distributions. Combines teacher-alignment gain, student drift, and entropy alignment under full-distribution or top-K teacher access; studies membership evidence rather than a new training objective. | 利用蒸馏前后学生分布的变化，审计提示是否参与过 OPD。结合教师对齐增益、学生漂移和熵对齐，支持教师完整分布或 top-K 访问；研究的是成员身份的证据，而非新的训练目标。 | [arXiv 2610.11423](https://arxiv.org/abs/2610.11423) | [M · v1](docs/SOURCE_AUDIT.md#paper-2610-11423) |
 | **More Methods, Better Agents?** | 2026-10-14 | Compares self-distillation methods against GRPO in multi-turn agent environments, evaluating performance, training stability, and computational cost. Finds no method consistently outperforms GRPO across the tested settings. | 在多轮智能体环境中比较自蒸馏方法与 GRPO，评估性能、训练稳定性和计算成本。发现没有方法能在所测试的设置中始终优于 GRPO。 | [arXiv 2610.19789](https://arxiv.org/abs/2610.19789) · [Code](https://github.com/aim-uofa/Self-Distillation-AgentRL) | [A · v1](docs/SOURCE_AUDIT.md#paper-2610-19789) |
+| **Rethinking Multi-Teacher Self-Distillation** | 2026-10-03 | Controlled comparison of off-policy teacher-trajectory NLL (SFT) and forward KL (Soft-KD) against hybrid teacher-prefix reverse KL (Offline-MOPD) and full student-rollout reverse KL (MOPD) using white-box same-base RL expert teachers. Across tested single-turn and multi-turn merging setups with rejection-sampled trajectories and independently tuned hyperparameters, all four objectives reach similar accuracy while MOPD uses substantially more training compute; findings are scoped to same-base expert merging. | 在白盒同基座 RL 专家教师设置下，受控对比离策略教师轨迹 NLL（SFT）、前向 KL（Soft-KD）、混合教师前缀反向 KL（Offline-MOPD）以及完整学生采样反向 KL（MOPD）。在使用拒绝采样轨迹并独立调优超参数的单轮与多轮合并测试中，四种目标取得相近准确率，而 MOPD 消耗明显更多训练算力；结论限定于同基座专家合并场景。 | [arXiv 2610.04272](https://arxiv.org/abs/2610.04272) | [M · v1](docs/SOURCE_AUDIT.md#paper-2610-04272) |
+
 
 ### Related Work: Two-Stage Policy Decoupling
 
