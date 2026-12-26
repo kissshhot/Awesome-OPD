@@ -1,7 +1,7 @@
 {
   "review_date": "2026-12-26",
   "baseline": "70fe1f235f59c77650ce535b856d5bdf22de4e9e",
-  "description": "Authorized literature additions; original taxonomy, identifiers, placement, labels and relative order remain fixed.",
+  "description": "Cumulative reviewed additions through 2026-12-26; original taxonomy, identifiers, placement, labels and relative order remain fixed. See the dated search records for review scope.",
   "entries": [
     {
       "id": "2601.18734",
@@ -372,6 +372,252 @@
       ],
       "name": "MOPD-Bench",
       "direction": ""
+    },
+    {
+      "id": "2610.16354",
+      "path": [
+        "Methods"
+      ],
+      "name": "VRSD",
+      "direction": "White-Box OPD · PI-based OPSD"
+    },
+    {
+      "id": "2610.25842",
+      "path": [
+        "Methods"
+      ],
+      "name": "C-OPSD",
+      "direction": "White-Box OPD · PI-based OPSD"
+    },
+    {
+      "id": "2610.32770",
+      "path": [
+        "Methods"
+      ],
+      "name": "On-Policy Self-Training",
+      "direction": "PI-based OPSD · Multimodal OPD"
+    },
+    {
+      "id": "2611.13680",
+      "path": [
+        "Methods"
+      ],
+      "name": "BOPD",
+      "direction": "White-Box OPD · PI-based OPSD"
+    },
+    {
+      "id": "2611.27125",
+      "path": [
+        "Related Work",
+        "Related Work: OPD Mechanism Analysis"
+      ],
+      "name": "OPD Learning Dynamics",
+      "direction": ""
+    },
+    {
+      "id": "2611.28359",
+      "path": [
+        "Methods"
+      ],
+      "name": "cOPD (Dual-Branch)",
+      "direction": "White-Box OPD"
+    },
+    {
+      "id": "2611.30325",
+      "path": [
+        "Methods"
+      ],
+      "name": "VOPD (Verifiable)",
+      "direction": "White-Box OPD · OPD × RL Hybrid"
+    },
+    {
+      "id": "2611.32515",
+      "path": [
+        "Methods"
+      ],
+      "name": "Branch and Consolidate",
+      "direction": "White-Box OPD · Industrial Multi-Teacher · Multimodal OPD"
+    },
+    {
+      "id": "2611.34397",
+      "path": [
+        "Methods"
+      ],
+      "name": "Uni-MOPD",
+      "direction": "White-Box OPD · Industrial Multi-Teacher · Multimodal OPD"
+    },
+    {
+      "id": "2611.34756",
+      "path": [
+        "Methods"
+      ],
+      "name": "CARE-OPD",
+      "direction": "White-Box OPD · Agent OPD"
+    },
+    {
+      "id": "2611.38242",
+      "path": [
+        "Methods"
+      ],
+      "name": "LookAheadOPD",
+      "direction": "White-Box OPD · Agent OPD"
+    },
+    {
+      "id": "2611.38946",
+      "path": [
+        "Related Work",
+        "Related Work: OPD Mechanism Analysis"
+      ],
+      "name": "Moving Away to Think More / TRA",
+      "direction": ""
+    },
+    {
+      "id": "2612.00078",
+      "path": [
+        "Methods"
+      ],
+      "name": "AdaOPD (Prefix Replay)",
+      "direction": "White-Box OPD · Agent OPD"
+    },
+    {
+      "id": "2612.00577",
+      "path": [
+        "Methods"
+      ],
+      "name": "OPSE",
+      "direction": "PI-based OPSD · OPD × RL Hybrid"
+    },
+    {
+      "id": "2612.01081",
+      "path": [
+        "Methods"
+      ],
+      "name": "SSA",
+      "direction": "White-Box OPD"
+    },
+    {
+      "id": "2612.01698",
+      "path": [
+        "Methods"
+      ],
+      "name": "CP-MOPD",
+      "direction": "White-Box OPD · Industrial Multi-Teacher · Multimodal OPD"
+    },
+    {
+      "id": "2612.04920",
+      "path": [
+        "Related Work",
+        "Related Work: OPD Mechanism Analysis"
+      ],
+      "name": "Recentering Thinking Models",
+      "direction": ""
+    },
+    {
+      "id": "2612.07534",
+      "path": [
+        "Methods"
+      ],
+      "name": "VISTA",
+      "direction": "White-Box OPD · Industrial Multi-Teacher"
+    },
+    {
+      "id": "2612.07712",
+      "path": [
+        "Methods"
+      ],
+      "name": "ReActOPSD",
+      "direction": "PI-based OPSD · Agent OPD"
+    },
+    {
+      "id": "2612.07748",
+      "path": [
+        "Methods"
+      ],
+      "name": "DWC",
+      "direction": "White-Box OPD"
+    },
+    {
+      "id": "2612.08461",
+      "path": [
+        "Methods"
+      ],
+      "name": "CD-OPD",
+      "direction": "White-Box OPD · CoT OPD"
+    },
+    {
+      "id": "2612.09310",
+      "path": [
+        "Methods"
+      ],
+      "name": "ECOS",
+      "direction": "White-Box OPD"
+    },
+    {
+      "id": "2612.12553",
+      "path": [
+        "Methods"
+      ],
+      "name": "Cox-OPD",
+      "direction": "White-Box OPD"
+    },
+    {
+      "id": "2612.13544",
+      "path": [
+        "Related Work",
+        "Related Work: OPD Mechanism Analysis"
+      ],
+      "name": "Recovery, Transfer and Forgetting",
+      "direction": ""
+    },
+    {
+      "id": "2612.15491",
+      "path": [
+        "Methods"
+      ],
+      "name": "Reliable Worse Teachers",
+      "direction": "White-Box OPD"
+    },
+    {
+      "id": "2612.16368",
+      "path": [
+        "Methods"
+      ],
+      "name": "ResiSight",
+      "direction": "White-Box OPD · PI-based OPSD · Multimodal OPD"
+    },
+    {
+      "id": "2612.17319",
+      "path": [
+        "Related Work",
+        "Related Work: OPD Mechanism Analysis"
+      ],
+      "name": "OPSD as Automatisation",
+      "direction": ""
+    },
+    {
+      "id": "2612.17722",
+      "path": [
+        "Related Work",
+        "Related Work: OPD Mechanism Analysis"
+      ],
+      "name": "Post-Training Arithmetic",
+      "direction": ""
+    },
+    {
+      "id": "2612.17933",
+      "path": [
+        "Methods"
+      ],
+      "name": "MinCPSD",
+      "direction": "Black-Box OPD · PI-based OPSD · CoT OPD"
+    },
+    {
+      "id": "2612.37194",
+      "path": [
+        "Methods"
+      ],
+      "name": "HI-OPD",
+      "direction": "White-Box OPD · Agent OPD"
     }
   ]
 }

@@ -20,7 +20,7 @@ When an original direction label has a conceptual boundary, explain the actual s
 
 These statuses describe source inspection, not experimental reproduction. If a source cannot be read, state the limitation rather than claiming verification. A proposed unverified addition should remain in the contribution discussion until its identity and scope can be established.
 
-For recent-literature updates, state a search cutoff and priority window, record queries and excluded or unverified candidates, and verify author credits as well as dates. Use the latest version available by the cutoff, not a later revision. Record revisions under the existing identifier. For technical reports, read the actual OPD section and distinguish a new distillation method from a system that uses OPD; a citation to OPD alone is not enough. The [2026-10-10 search record](docs/RECENT_SEARCH_2026-10-10.md) shows the evidence trail for the current additions.
+For recent-literature updates, state a search cutoff and priority window, record queries and excluded or unverified candidates, and verify author credits as well as dates. Use the latest version available by the cutoff, not a later revision. Record revisions under the existing identifier. For technical reports, read the actual OPD section and distinguish a new distillation method from a system that uses OPD; a citation to OPD alone is not enough. The [2026-12-26 search record](docs/RECENT_SEARCH_2026-12-26.md) shows the current update and links to the historical search. The addition manifest keeps its original filename and is cumulative; update its review date and entries without changing the preservation baseline.
 
 ## Language and Entry Format
 
