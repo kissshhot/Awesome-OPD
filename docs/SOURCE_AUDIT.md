@@ -2,7 +2,7 @@
 
 Review date: **2026-12-26**. Inventory baseline: **70fe1f235f59c77650ce535b856d5bdf22de4e9e**.
 
-The baseline README contained **73 unique arXiv papers**: 1 survey, 46 method entries, and 26 related-work entries. Its badge reported 70. All 73 paper identifiers and canonical source URLs are retained. The cumulative additions contain **44** verified papers and technical reports, for **117** total entries. Decorative badges with stale counts were replaced by an auditable total. The baseline section names, heading levels, order, paper placement, direction labels, relative order of original entries, and original section anchors are preserved. New entries are appended within existing sections.
+The baseline README contained **73 unique arXiv papers**: 1 survey, 46 method entries, and 26 related-work entries. Its badge reported 70. All 73 paper identifiers and canonical source URLs are retained. The cumulative additions contain **45** verified papers and technical reports, for **118** total entries. Decorative badges with stale counts were replaced by an auditable total. The baseline section names, heading levels, order, paper placement, direction labels, relative order of original entries, and original section anchors are preserved. New entries are appended within existing sections.
 
 The organizational reference was inspected at **ecbf5d7**. Its tabular presentation, date/source fields, and verification column informed entry formatting. Its numbered categories were not adopted. The OPD repository's original classification is retained, and the reference's claims and confirmation marks are not evidence for OPD papers.
 
@@ -41,6 +41,8 @@ Targeted author-suggested addition on **2026-10-15**: arXiv:2610.19789 was check
 PR #3 adds [MultiAgent-OPD](https://arxiv.org/abs/2610.23234); its source metadata and cited method passages were rechecked on **2026-12-26**. Earlier records retain their original review scope.
 
 PR #4 adds [Rethinking Multi-Teacher Self-Distillation](https://arxiv.org/abs/2610.04272); its source metadata and cited method passages were rechecked on **2026-12-26**. Earlier records retain their original review scope.
+
+PR #5 adds [MOPD-Bench](https://arxiv.org/abs/2612.36522); its source metadata and cited method passages were rechecked on **2026-12-26**. Earlier records retain their original review scope.
 
 ## Per-Paper Evidence
 
@@ -165,6 +167,7 @@ Existing rows were checked on 2026-10-10; the arXiv:2610.19789 addition was chec
 | <a id="paper-2610-19789"></a>[2610.19789](https://arxiv.org/abs/2610.19789) | More Methods, Better Agents? A Reality Check on Self-Distillation in Agentic Reinforcement Learning<br>Authors: Linhao Zhong, Bozhen Fang, Xuehao Wang, Duochao Shi, Zekai Luo, Guangming Yao, Yi Yuan, Hao Chen, Jingdong Chen, Chunhua Shen | 2026-10-14 | v1 · 2026-10-14 | A — abstract and submission history |
 | <a id="paper-2610-23234"></a>[2610.23234](https://arxiv.org/abs/2610.23234) | MultiAgent-OPD: End-to-End Training of Hierarchical Multi-Agent Systems with On-Policy Distillation<br>Authors: Yuhan Sun, Jiaxin Zhao, Yongdong Luo, Yibo Hu, Meiguang Jin, Junfeng Ma, Weixun Wang, Weihang Pan, Zhongan Bi | 2026-10-16 | v2 · 2026-10-20 | M — abstract/history + [Sections 3.2–3.3, Eqs. 2–5](https://arxiv.org/html/2610.23234v2#S3.SS3) |
 | <a id="paper-2610-04272"></a>[2610.04272](https://arxiv.org/abs/2610.04272) | Rethinking Self-Distillation for Multi-Teacher Capability Merging<br>Authors: Roy Xie, Dan Friedman, Feng Nan, Yukun Huang, Zhichao Xu, Chengjiu Zhang, Jun Xu, Manaal Faruqui, Vivek Rathod, Bhuwan Dhingra | 2026-10-03 | v1 · 2026-10-03 | M — abstract/history + [Section 3.1](https://arxiv.org/html/2610.04272v1) |
+| <a id="paper-2612-36522"></a>[2612.36522](https://arxiv.org/abs/2612.36522) | Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation<br>Authors: Linhao Zhong, Huanyi Zheng, Liyang Li, Xuehao Wang, Duochao Shi, Haokai Zhang, Jiuhe Shu, Xiaoman Li, Hao Chen, Jingdong Chen, Chunhua Shen | 2026-12-22 | v1 · 2026-12-22 | M — abstract/history + [Sections 3–6 and Appendix A.2](https://arxiv.org/html/2612.36522v1) |
 
 
 ## Maintenance

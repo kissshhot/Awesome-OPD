@@ -363,6 +363,15 @@
       ],
       "name": "Rethinking Multi-Teacher Self-Distillation",
       "direction": ""
+    },
+    {
+      "id": "2612.36522",
+      "path": [
+        "Related Work",
+        "Related Work: OPD Mechanism Analysis"
+      ],
+      "name": "MOPD-Bench",
+      "direction": ""
     }
   ]
 }
