@@ -1,7 +1,7 @@
 {
-  "review_date": "2026-12-26",
+  "review_date": "2027-01-01",
   "baseline": "43cf1eb1570b7328da992840a340d2355400548b",
-  "description": "Cumulative reviewed additions through 2026-12-26; original taxonomy, identifiers, placement, labels and relative order remain fixed. See the dated search records for review scope.",
+  "description": "Cumulative reviewed additions through 2027-01-01; original taxonomy, identifiers, placement, labels and relative order remain fixed. See the dated search records for review scope.",
   "entries": [
     {
       "id": "2601.18734",
@@ -618,6 +618,14 @@
       ],
       "name": "HI-OPD",
       "direction": "White-Box OPD · Agent OPD"
+    },
+    {
+      "id": "2605.27186",
+      "path": [
+        "Methods"
+      ],
+      "name": "MAIGO",
+      "direction": "PI-based OPSD"
     }
   ]
 }

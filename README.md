@@ -2,7 +2,7 @@
 
 A curated reading list on **on-policy distillation**, **on-policy self-distillation**, and related post-training research. OPD learns from teacher feedback on student-generated trajectories to reduce the training–inference distribution mismatch of offline imitation.
 
-**148 papers** · **Source review: 2026-12-26** · **English and Chinese paper summaries**
+**149 papers** · **Source review: 2027-01-01** · **English and Chinese paper summaries**
 
 [Table of contents](#table-of-contents) · [Scope and terminology](#scope-and-terminology) · [Source audit](docs/SOURCE_AUDIT.md) · [Recent additions](docs/RECENT_SEARCH_2026-12-26.md) · [Contributing](CONTRIBUTING.md)
 
@@ -116,9 +116,9 @@ Browse the original directions below, then jump to the full English and Chinese 
 ### ♻️ PI-based OPSD
 
 <details>
-<summary>Browse 17 papers</summary>
+<summary>Browse 18 papers</summary>
 
-[PID](#paper-2602-04942) · [SDPG](#paper-2606-04036) · [PBSD](#paper-2606-09348) · [Self-Distilled Reasoner / OPSD](#paper-2601-18734) · [u-OPSD](#paper-2608-06296) · [SR-OPSD](#paper-2608-09745) · [LOPD](#paper-2608-13040) · [ReTeach](#paper-2610-11529) · [SGUID](#paper-2610-12367) · [VRSD](#paper-2610-16354) · [C-OPSD](#paper-2610-25842) · [On-Policy Self-Training](#paper-2610-32770) · [BOPD](#paper-2611-13680) · [OPSE](#paper-2612-00577) · [ReActOPSD](#paper-2612-07712) · [ResiSight](#paper-2612-16368) · [MinCPSD](#paper-2612-17933)
+[PID](#paper-2602-04942) · [SDPG](#paper-2606-04036) · [PBSD](#paper-2606-09348) · [Self-Distilled Reasoner / OPSD](#paper-2601-18734) · [u-OPSD](#paper-2608-06296) · [SR-OPSD](#paper-2608-09745) · [LOPD](#paper-2608-13040) · [ReTeach](#paper-2610-11529) · [SGUID](#paper-2610-12367) · [VRSD](#paper-2610-16354) · [C-OPSD](#paper-2610-25842) · [On-Policy Self-Training](#paper-2610-32770) · [BOPD](#paper-2611-13680) · [OPSE](#paper-2612-00577) · [ReActOPSD](#paper-2612-07712) · [ResiSight](#paper-2612-16368) · [MinCPSD](#paper-2612-17933) · [MAIGO](#paper-2605-27186)
 
 </details>
 
@@ -331,6 +331,7 @@ All 46 original method entries remain here, with their original direction labels
 | **ResiSight**<a id="paper-2612-16368"></a><br>White-Box OPD · PI-based OPSD · Multimodal OPD | 2026-12-10 | Queries a self-teacher with full and retained visual tokens at the same compressed student's prefix. Their disagreement gates full-view supervision, while an additional rescue term emphasizes image-stabilized predictions to adapt the decoder without copying inaccessible visual evidence. | 在压缩视觉词元后的学生前缀上，分别用完整和保留视觉词元查询自教师。两者分歧控制完整视图监督的门控，另以补救项强调由图像稳定的预测，使解码器适应压缩并减少复制不可见视觉证据。 | [arXiv 2612.16368](https://arxiv.org/abs/2612.16368) | [A · v1](docs/SOURCE_AUDIT.md#paper-2612-16368) |
 | **MinCPSD**<a id="paper-2612-17933"></a><br>Black-Box OPD · PI-based OPSD · CoT OPD | 2026-12-11 | A text-only external teacher diagnoses failed student reasoning and supplies brief guidance. A frozen student copy converts guidance into white-box token targets, calibrated against a same-problem placebo, and supervises unguided student rollouts with reverse KL; external teacher logits are unnecessary. | 仅输出文本的外部教师诊断失败学生推理并提供简短指导。冻结的学生副本将指导转为白盒词元目标，以同题安慰剂提示校准，再用反向 KL 监督无指导学生轨迹；不需要外部教师 logits。 | [arXiv 2612.17933](https://arxiv.org/abs/2612.17933) | [M · v2](docs/SOURCE_AUDIT.md#paper-2612-17933) |
 | **HI-OPD**<a id="paper-2612-37194"></a><br>White-Box OPD · Agent OPD | 2026-12-22 | Combines token-level teacher imitation on student trajectories with calibrated turn-level hindsight credit derived from complete trajectories and outcomes. Dynamically shifts weight from imitation toward progress as the student improves, targeting unreliable partial-context guidance and restricted exploration. | 结合学生轨迹上的词元级教师模仿，以及根据完整轨迹和结果校准的轮级后见贡献。随着学生提高，动态将权重从模仿转向进展，针对局部上下文指导不可靠和探索受限的问题。 | [arXiv 2612.37194](https://arxiv.org/abs/2612.37194) | [A · v1](docs/SOURCE_AUDIT.md#paper-2612-37194) |
+| **MAIGO**<a id="paper-2605-27186"></a><br>PI-based OPSD | 2026-05-26 | The student generates multi-turn replies and learns from its own policy under cleaner contexts. Middle-turn references omit previous assistant replies, while answer-turn references use the complete user dialogue and the full task. | 学生模型生成多轮回复，并向自身策略在更干净的上下文中给出的分布学习。中间轮的参考上下文去掉此前的助手回复，作答轮则使用完整的用户对话和完整任务。 | [arXiv 2605.27186](https://arxiv.org/abs/2605.27186) | [A · v2](docs/SOURCE_AUDIT.md#paper-2605-27186) |
 
 [Back to contents](#table-of-contents) · [Browse directions](#direction-overview)
 
