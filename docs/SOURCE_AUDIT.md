@@ -1,8 +1,8 @@
 # Source Audit
 
-Review date: **2026-12-26**. Inventory baseline: **70fe1f235f59c77650ce535b856d5bdf22de4e9e**.
+Review date: **2027-01-01**. Inventory baseline: **70fe1f235f59c77650ce535b856d5bdf22de4e9e**.
 
-The baseline README contained **73 unique arXiv papers**: 1 survey, 46 method entries, and 26 related-work entries. Its badge reported 70. All 73 paper identifiers and canonical source URLs are retained. The cumulative additions contain **75** verified papers and technical reports, for **148** total entries. Decorative badges with stale counts were replaced by an auditable total. The baseline section names, heading levels, order, paper placement, direction labels, relative order of original entries, and original section anchors are preserved. New entries are appended within existing sections.
+The baseline README contained **73 unique arXiv papers**: 1 survey, 46 method entries, and 26 related-work entries. Its badge reported 70. All 73 paper identifiers and canonical source URLs are retained. The cumulative additions contain **76** verified papers and technical reports, for **149** total entries. Decorative badges with stale counts were replaced by an auditable total. The baseline section names, heading levels, order, paper placement, direction labels, relative order of original entries, and original section anchors are preserved. New entries are appended within existing sections.
 
 The organizational reference was inspected at **ecbf5d7**. Its tabular presentation, date/source fields, and verification column informed entry formatting. Its numbered categories were not adopted. The OPD repository's original classification is retained, and the reference's claims and confirmation marks are not evidence for OPD papers.
 
@@ -198,6 +198,7 @@ The original 114 records retain their 2026-10-10 evidence. The 34 records identi
 | <a id="paper-2612-17722"></a>[2612.17722](https://arxiv.org/abs/2612.17722) | The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient<br>Authors:Yufa Zhou, Yu Li | 2026-12-10 | v1 · 2026-12-10 | A — abstract and submission history; checked 2026-12-26 |
 | <a id="paper-2612-17933"></a>[2612.17933](https://arxiv.org/abs/2612.17933) | MinCPSD: Contrastive On-Policy Self-Distillation for Thinking Models via Black-Box Failure Diagnosis<br>Authors:Jiahui Li, Chenxu Zhang, Jin Lu, Fei Dou | 2026-12-11 | v2 · 2026-12-20 | M — abstract/history + [Section 3.2](https://arxiv.org/html/2612.17933v2); checked 2026-12-26 |
 | <a id="paper-2612-37194"></a>[2612.37194](https://arxiv.org/abs/2612.37194) | HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent<br>Authors:Yufei Chen, Yukun Zhao, Lingyong Yan, Shuaiqiang Wang, Dawei Yin, Pengjie Ren, Zhumin Chen, Maarten de Rijke, Zhaochun Ren | 2026-12-22 | v1 · 2026-12-22 | A — abstract and submission history; checked 2026-12-26 |
+| <a id="paper-2605-27186"></a>[2605.27186](https://arxiv.org/abs/2605.27186) | MAIGO: Mitigating Lost-in-Conversation with History-Cleaned On-Policy Self-Distillation<br>Authors: Haoyu Zheng, Yun Zhu, Shu Yuan, Shangming Chen, Qing Wang, Wenqiao Zhang, Jun Xiao, Yueting Zhuang | 2026-05-26 | v2 · 2026-08-30 | A — abstract and submission history, checked 2027-01-01 |
 
 ## Maintenance
 
